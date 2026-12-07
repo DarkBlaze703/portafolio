@@ -94,11 +94,6 @@ const PROYECTOS = [
     video: 'https://youtu.be/nlFLdiEH4yM',
     rol: 'Idea creativa y armado del video final.',
     texto: 'El Relojero es un narrador original para videos de misterio: un anciano relojero cuyos relojes se detienen solos a la hora exacta de cada tragedia sin resolver. En este episodio cuenta la leyenda de Okiku, la muñeca japonesa cuyo cabello, según dicen, no deja de crecer. El proyecto pasó por investigación de fuentes, guion por escenas, storyboard y diseño del personaje en cinco estilos antes del montaje final, con un video horizontal y un short vertical para redes. Imágenes, animación y voz creadas con herramientas de inteligencia artificial.',
-    docs: [
-      ['Guion del video', 'assets/docs/okiku-guion.pdf'],
-      ['Storyboard', 'assets/docs/okiku-storyboard.pdf'],
-      ['Investigación', 'assets/docs/okiku-investigacion.pdf'],
-    ],
     frames: [
       { slate: true, kind: 'Video · 4:50', name: 'La muñeca Okiku', play: true, video: 'https://youtu.be/nlFLdiEH4yM' },
       { slate: true, kind: 'Short vertical', name: 'Tráiler para redes', play: true, video: 'https://youtube.com/shorts/JFp29vTRQ3o' },

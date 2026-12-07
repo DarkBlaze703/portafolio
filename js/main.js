@@ -93,6 +93,7 @@ const PROYECTOS = [
     id: 'relojero', n: '08', tipo: 'Video narrativo con IA · 4:50', titulo: 'El Relojero: La muñeca Okiku',
     video: 'https://youtu.be/nlFLdiEH4yM',
     rol: 'Idea creativa y armado del video final.',
+    docs: [['Investigación', 'assets/docs/okiku-investigacion.pdf']],
     texto: 'El Relojero es un narrador original para videos de misterio: un anciano relojero cuyos relojes se detienen solos a la hora exacta de cada tragedia sin resolver. En este episodio cuenta la leyenda de Okiku, la muñeca japonesa cuyo cabello, según dicen, no deja de crecer. El proyecto pasó por investigación de fuentes, guion por escenas, storyboard y diseño del personaje en cinco estilos antes del montaje final, con un video horizontal y un short vertical para redes. Imágenes, animación y voz creadas con herramientas de inteligencia artificial.',
     frames: [
       { slate: true, kind: 'Video · 4:50', name: 'La muñeca Okiku', play: true, video: 'https://youtu.be/nlFLdiEH4yM' },

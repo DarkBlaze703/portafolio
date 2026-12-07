@@ -89,11 +89,31 @@ const PROYECTOS = [
       { slate: true, kind: 'Biografía sonora', name: 'Giorgio Moroder', play: true },
     ],
   },
+  {
+    id: 'relojero', n: '08', tipo: 'Video narrativo con IA · 4:50', titulo: 'El Relojero: La muñeca Okiku',
+    video: 'https://youtu.be/nlFLdiEH4yM',
+    rol: 'Idea creativa y armado del video final.',
+    texto: 'El Relojero es un narrador original para videos de misterio: un anciano relojero cuyos relojes se detienen solos a la hora exacta de cada tragedia sin resolver. En este episodio cuenta la leyenda de Okiku, la muñeca japonesa cuyo cabello, según dicen, no deja de crecer. El proyecto pasó por investigación de fuentes, guion por escenas, storyboard y diseño del personaje en cinco estilos antes del montaje final, con un video horizontal y un short vertical para redes. Imágenes, animación y voz creadas con herramientas de inteligencia artificial.',
+    docs: [
+      ['Guion del video', 'assets/docs/okiku-guion.pdf'],
+      ['Storyboard', 'assets/docs/okiku-storyboard.pdf'],
+      ['Investigación', 'assets/docs/okiku-investigacion.pdf'],
+    ],
+    frames: [
+      { slate: true, kind: 'Video · 4:50', name: 'La muñeca Okiku', play: true, video: 'https://youtu.be/nlFLdiEH4yM' },
+      { slate: true, kind: 'Short vertical', name: 'Tráiler para redes', play: true, video: 'https://youtube.com/shorts/JFp29vTRQ3o' },
+      { img: 'assets/img/relojero-noir.jpg', pos: '50% 30%', alt: 'El Relojero en estilo noir, el que se usó en el video', big: true },
+      { img: 'assets/img/relojero-realista.jpg', pos: '50% 30%', alt: 'El Relojero en estilo realista', big: true },
+      { img: 'assets/img/relojero-3d.jpg', pos: '50% 30%', alt: 'El Relojero en estilo 3D', big: true },
+      { img: 'assets/img/relojero-caricatura.jpg', pos: '50% 30%', alt: 'El Relojero en estilo caricatura', big: true },
+      { img: 'assets/img/relojero-plastilina.jpg', pos: '50% 30%', alt: 'El Relojero en estilo plastilina', big: true },
+    ],
+  },
 ];
 
 const FOTOS = [
   {
-    id: 'fotos', n: '08', tipo: 'Fotografía', titulo: 'Retrato, paisaje y eventos',
+    id: 'fotos', n: '09', tipo: 'Fotografía', titulo: 'Retrato, paisaje y eventos',
     frames: [
       { img: 'assets/img/retrato01.jpg', alt: 'Retrato en blanco y negro, una mano abierta cubre parte del rostro' },
       { img: 'assets/img/img_7293.jpg', alt: 'Retrato en primer plano con maquillaje artístico rojo, peinado alto y uñas largas' },
@@ -307,6 +327,7 @@ function toEmbed(url) {
     if (u.hostname.includes('youtu.be')) return `https://www.youtube-nocookie.com/embed/${u.pathname.slice(1)}`;
     if (u.hostname.includes('youtube.com')) {
       if (u.pathname.startsWith('/embed/')) return url;
+      if (u.pathname.startsWith('/shorts/')) return `https://www.youtube-nocookie.com/embed/${u.pathname.split('/')[2]}`;
       const v = u.searchParams.get('v'); if (v) return `https://www.youtube-nocookie.com/embed/${v}`;
     }
     if (u.hostname.includes('vimeo.com')) { const id = u.pathname.split('/').filter(Boolean).pop(); return `https://player.vimeo.com/video/${id}`; }

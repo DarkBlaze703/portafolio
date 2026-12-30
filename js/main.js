@@ -105,11 +105,25 @@ const PROYECTOS = [
       { img: 'assets/img/relojero-plastilina.jpg', pos: '50% 30%', alt: 'El Relojero en estilo plastilina', big: true },
     ],
   },
+  {
+    id: 'coro', n: '09', tipo: 'Videoclip musical · 2:50', titulo: 'Nace el niño en un portal',
+    video: 'https://youtu.be/WviRCs9PbfY',
+    rol: 'Dirección y edición.',
+    texto: 'Videoclip navideño realizado junto al Coro Santa Cecilia de la parroquia Nuestra Señora de la Alegría. Alterna la grabación de las voces y el teclado en el estudio con el coro completo cantando de noche, al aire libre, frente a un gran árbol de Navidad iluminado.',
+    creditos: [
+      ['Dirección y edición', 'Christian Vasquez'],
+      ['Interpretación', 'Coro Santa Cecilia'],
+      ['Letra y música', 'Carmelo Erdozáin'],
+    ],
+    frames: [
+      { slate: true, kind: 'Videoclip', name: 'Nace el niño en un portal', play: true },
+    ],
+  },
 ];
 
 const FOTOS = [
   {
-    id: 'fotos', n: '09', tipo: 'Fotografía', titulo: 'Retrato, paisaje y eventos',
+    id: 'fotos', n: '10', tipo: 'Fotografía', titulo: 'Retrato, paisaje y eventos',
     frames: [
       { img: 'assets/img/retrato01.jpg', alt: 'Retrato en blanco y negro, una mano abierta cubre parte del rostro' },
       { img: 'assets/img/img_7293.jpg', alt: 'Retrato en primer plano con maquillaje artístico rojo, peinado alto y uñas largas' },
